@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; object-src 'none'">
+  <title>رِواق</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="home.js" defer></script>
+</head>
+<body>
+  <main id="stage" class="shell">
+    <header class="masthead">
+      <div class="brand"><span class="brand-glyph" aria-hidden="true"><i></i></span><h1 id="brand">رِواق</h1></div>
+      <div class="head-tools"><time id="clock" dir="ltr"></time><span class="tool-seam" aria-hidden="true"></span><button id="options" class="option-button" type="button"></button></div>
+    </header>
+    <section id="hero" class="hero">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <h2 id="feature-title"></h2><p id="feature-copy"></p>
+        <button id="feature" class="primary" type="button"></button>
+      </div>
+    </section>
+    <section class="launchpad" aria-labelledby="shelf-title">
+      <header class="shelf-head"><h2 id="shelf-title"></h2><button id="organize" type="button" class="quiet"></button></header>
+      <div id="cards" class="cards"></div>
+      <p id="empty" hidden></p>
+      <div id="other" class="other" hidden><span id="other-label"></span><div id="other-apps"></div></div>
+    </section>
+    <footer><span id="control-tip" class="tip"></span></footer>
+  </main>
+  <div id="shade" class="shade" hidden>
+    <section role="dialog" aria-modal="true" aria-labelledby="panel-title" class="dialog">
+      <header class="panel-head"><h2 id="panel-title"></h2><button id="close-panel" class="quiet" type="button"></button></header>
+      <div id="panel-body"></div>
+      <p id="status" role="status" class="status"></p>
+    </section>
+  </div>
+  <noscript>يحتاج رِواق إلى تفعيل JavaScript. Riwaq needs JavaScript to run.</noscript>
+</body>
+</html>
+

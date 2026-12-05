@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; connect-src https: http:; media-src https: http:; base-uri 'none'; object-src 'none'">
+  <title>LG B8</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="iptv.css">
+</head>
+<body>
+  <main class="home">
+    <header class="mast">
+      <div class="brand"><span class="sigil" aria-hidden="true"></span><h1 id="brand" dir="ltr">LG B8</h1></div>
+      <div class="utilities">
+        <small id="status" role="status"></small>
+        <time id="clock" dir="auto"></time>
+        <button id="open-iptv" type="button">القنوات</button>
+        <button id="open-store" type="button">متجر التطبيقات</button>
+        <button id="lang" type="button" lang="en">English</button>
+      </div>
+    </header>
+    <nav id="session-tabs" aria-label="أوضاع الاستخدام">
+      <button type="button" id="session-family" data-key="session-family" aria-pressed="true">العائلة</button>
+      <button type="button" id="session-cinema" data-key="session-cinema" aria-pressed="false">سينما</button>
+      <button type="button" id="session-games" data-key="session-games" aria-pressed="false">ألعاب</button>
+    </nav>
+    <section class="feature">
+      <canvas id="oasis" width="1120" height="400" aria-hidden="true"></canvas>
+      <div class="feature-copy context-panel"><p id="today"></p><h2 id="greeting"></h2>
+      <p id="scene-summary"></p>
+      <div id="featured"></div>
+      </div>
+    </section>
+    <section class="shelf app-shelf" aria-labelledby="app-title">
+      <div class="shelf-head"><h2 id="app-title">التطبيقات</h2><span id="favorite-hint"></span></div>
+      <div id="apps" class="rail"></div>
+    </section>
+    <section class="shelf input-shelf" aria-labelledby="input-title">
+      <h2 id="input-title">المداخل</h2>
+      <div id="inputs" class="rail"></div>
+    </section>
+    <section class="shelf tool-shelf" aria-labelledby="tool-title">
+      <h2 id="tool-title">الأدوات</h2>
+      <div id="tools" class="rail"></div>
+    </section>
+  </main>
+  <section id="iptv" hidden aria-labelledby="iptv-title">
+    <header class="iptv-head"><h2 id="iptv-title"></h2><button id="iptv-close" type="button"></button></header>
+    <nav class="iptv-nav">
+      <button id="iptv-channels" type="button"></button>
+      <button id="iptv-guide" type="button"></button>
+      <button id="iptv-favorites" type="button"></button>
+      <button id="iptv-settings" type="button"></button>
+      <p id="iptv-status" role="status"></p>
+    </nav>
+    <div class="iptv-layout">
+      <section class="iptv-sidebar" aria-labelledby="iptv-channels">
+        <div id="iptv-list"></div>
+        <div id="iptv-pages">
+          <button id="iptv-prev" type="button"></button><span id="iptv-page"></span><button id="iptv-next" type="button"></button>
+        </div>
+      </section>
+      <section class="iptv-stage">
+        <div class="iptv-screen">
+          <video id="iptv-video" preload="none" playsinline></video>
+          <p id="iptv-empty"></p>
+        </div>
+        <h3 id="iptv-tuned"></h3>
+        <p id="iptv-program"></p>
+        <progress id="iptv-progress" max="100" value="0" hidden></progress>
+        <div class="iptv-actions">
+          <button id="iptv-channel-prev" type="button"></button>
+          <button id="iptv-channel-next" type="button"></button>
+          <button id="iptv-star" type="button"></button>
+          <button id="iptv-expand" type="button"></button>
+        </div>
+        <section id="iptv-guide-details" hidden aria-labelledby="iptv-schedule-title">
+          <h3 id="iptv-schedule-title"></h3>
+          <div id="iptv-schedule"></div>
+        </section>
+      </section>
+    </div>
+    <div id="iptv-config" role="dialog" aria-modal="true" aria-labelledby="iptv-config-title" hidden>
+      <form class="iptv-form" novalidate>
+        <h3 id="iptv-config-title"></h3>
+        <label for="iptv-playlist" id="iptv-playlist-label"></label>
+        <input id="iptv-playlist" type="url" dir="ltr" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="4096" placeholder="https://" required>
+        <label for="iptv-xmltv" id="iptv-xmltv-label"></label>
+        <input id="iptv-xmltv" type="url" dir="ltr" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="4096" placeholder="https://">
+        <p id="iptv-setup-status" role="status"></p>
+        <button id="iptv-load" type="submit"></button><button id="iptv-cancel" type="button"></button>
+      </form>
+    </div>
+  </section>
+  <section id="store" hidden aria-labelledby="store-title">
+    <header class="store-head">
+      <div><p>webOS Homebrew</p><h2 id="store-title"></h2></div>
+      <button type="button" id="store-close"></button>
+    </header>
+    <div class="store-bar">
+      <p id="store-status" role="status" aria-live="polite"></p>
+      <button type="button" id="store-reload"></button>
+      <button type="button" id="store-community"></button>
+    </div>
+    <div id="store-grid"></div>
+    <div id="store-confirm" role="dialog" aria-modal="true" aria-labelledby="store-question" hidden>
+      <div class="store-prompt"><h3 id="store-question"></h3><p id="store-version" dir="ltr"></p>
+      <button id="store-approve" type="button"></button><button id="store-cancel" type="button"></button></div>
+    </div>
+  </section>
+  <div id="notice" role="status" hidden></div>
+  <script src="oasis.js"></script>
+  <script src="tv.js"></script>
+  <script src="store.js"></script>
+  <script src="iptv-data.js"></script>
+  <script src="iptv.js"></script>
+  <script src="madar.js"></script>
+</body>
+</html>
+

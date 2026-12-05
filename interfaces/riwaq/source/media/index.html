@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: https: http://192.0.2.1:8275; media-src https: http://192.0.2.1:8275; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>رِواق — وسائطي</title>
+  <link rel="stylesheet" href="media.css">
+</head>
+<body>
+  <main id="library" class="page">
+    <header class="topbar">
+      <a id="home" class="brand" href="../index.html?lang=ar" data-focusable data-i18n="home">الرئيسية</a>
+      <span class="wordmark" data-i18n="brand">رِواق</span>
+      <button id="language" class="quiet" type="button" data-focusable>English</button>
+    </header>
+    <section class="intro">
+      <p class="eyebrow" data-i18n="eyebrow">على الشاشة الكبيرة</p>
+      <h1 data-i18n="heading">وسائطي</h1>
+      <p class="lead" data-i18n="intro">اعرض صورة أو شغّل فيديو أو صوتًا من رابطك المباشر، أو من ملف تشاركه من الكمبيوتر.</p>
+    </section>
+    <section class="kind-panel" aria-labelledby="kindLabel">
+      <h2 id="kindLabel" data-i18n="kind">نوع الوسائط</h2>
+      <div class="kind-row" role="radiogroup" aria-labelledby="kindLabel">
+        <button type="button" class="kind is-selected" data-kind="video" role="radio" aria-checked="true" data-focusable data-i18n="video">فيديو</button>
+        <button type="button" class="kind" data-kind="image" role="radio" aria-checked="false" data-focusable data-i18n="image">صورة</button>
+        <button type="button" class="kind" data-kind="audio" role="radio" aria-checked="false" data-focusable data-i18n="audio">صوت</button>
+      </div>
+    </section>
+    <div class="source-row">
+      <section class="panel source-panel" aria-labelledby="linkHeading">
+        <span class="source-number">01</span>
+        <h2 id="linkHeading" data-i18n="linkHeading">رابط مباشر</h2>
+        <label for="sourceUrl" data-i18n="urlLabel">رابط ملف شخصي يبدأ بـ HTTPS</label>
+        <input id="sourceUrl" type="url" dir="ltr" maxlength="4096" autocomplete="off" spellcheck="false" placeholder="https://example.com/my-video.mp4" data-focusable>
+        <label for="sourceTitle" data-i18n="titleLabel">اسم للمفضلة — اختياري</label>
+        <input id="sourceTitle" type="text" maxlength="60" autocomplete="off" data-focusable>
+        <div class="actions">
+          <button id="playUrl" type="button" class="primary" data-focusable data-i18n="playUrl">عرض / تشغيل الرابط</button>
+          <button id="saveUrl" type="button" class="secondary" data-focusable data-i18n="save">حفظ في المفضلة</button>
+        </div>
+        <p class="hint" data-i18n="directHint">استخدم رابط الملف نفسه، لا صفحة مشاهدة. لا تُفتح الروابط حتى تختار عرضها أو تشغيلها.</p>
+      </section>
+      <section class="panel source-panel computer" aria-labelledby="computerHeading">
+        <span class="source-number">02</span>
+        <h2 id="computerHeading" data-i18n="computerHeading">من الكمبيوتر</h2>
+        <label for="computerCode" data-i18n="codeLabel">رمز مشاركة الملف — 6 أرقام</label>
+        <input id="computerCode" class="code-input" type="text" inputmode="numeric" pattern="[0-9٠-٩۰-۹]{6}" maxlength="6" dir="ltr" autocomplete="off" spellcheck="false" placeholder="000000" data-focusable>
+        <p class="hint" data-i18n="computerHint">اختر ملفًا في أداة المشاركة على الكمبيوتر، ثم أدخل رمزه واختر نوعه أعلاه. أبقِ أداة المشاركة مفتوحة وعلى شبكة Wi-Fi نفسها.</p>
+        <button id="playCode" type="button" class="primary" data-focusable data-i18n="playCode">عرض / تشغيل الملف</button>
+        <p class="hint" data-i18n="codePrivacy">الرمز مؤقت ويخص ملفًا واحدًا؛ لا يُحفظ في المفضلة.</p>
+      </section>
+    </div>
+    <p id="formStatus" class="notice" role="status" aria-live="polite"></p>
+    <section class="favorites-section" aria-labelledby="favoritesHeading">
+      <div class="section-heading"><h2 id="favoritesHeading" data-i18n="favorites">المفضلة</h2><span id="favoriteCount" class="badge">0 / 16</span></div>
+      <p class="hint" data-i18n="favoritesHint">روابط محفوظة على هذا الجهاز فقط. لا نرفع ملفاتك ولا نحمل صورًا مصغرة تلقائيًا.</p>
+      <div id="favorites" class="favorites"></div>
+    </section>
+    <footer class="footer" data-i18n="remoteHint">الأسهم للتنقل · موافق للاختيار · رجوع للعودة إلى الرئيسية</footer>
+  </main>
+  <section id="viewer" class="viewer" hidden aria-label="Media viewer">
+    <header class="viewer-bar">
+      <a id="viewerHome" class="secondary" href="../index.html?lang=ar" data-focusable data-i18n="home">الرئيسية</a>
+      <h2 id="viewerTitle"></h2>
+      <button id="closeViewer" type="button" class="secondary" data-focusable data-i18n="close">إغلاق المشغّل</button>
+    </header>
+    <div id="stage" class="stage"></div>
+    <div class="player-bottom">
+      <p id="playerStatus" class="player-status" role="status" aria-live="polite"></p>
+      <p id="mediaInfo" class="media-info"></p>
+      <div id="transport" class="transport">
+        <div class="time-row"><span id="elapsed" dir="ltr">0:00</span><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Playback position" disabled data-focusable><span id="duration" dir="ltr">0:00</span></div>
+        <div class="actions centered">
+          <button id="skipBack" type="button" class="secondary" data-focusable data-i18n="skipBack">رجوع 10 ثوانٍ</button>
+          <button id="togglePlay" type="button" class="primary" data-focusable data-i18n="pause">إيقاف مؤقت</button>
+          <button id="skipForward" type="button" class="secondary" data-focusable data-i18n="skipForward">تقديم 10 ثوانٍ</button>
+          <button id="stop" type="button" class="secondary" data-focusable data-i18n="stop">إيقاف وإغلاق</button>
+        </div>
+      </div>
+      <div id="gallery" class="actions centered" hidden>
+        <button id="previousImage" type="button" class="secondary" data-focusable data-i18n="previous">الصورة السابقة</button>
+        <span id="imagePosition" class="badge" dir="ltr"></span>
+        <button id="nextImage" type="button" class="secondary" data-focusable data-i18n="next">الصورة التالية</button>
+      </div>
+      <p class="viewer-hint" data-i18n="viewerHint">رجوع يغلق الوسائط ويعيدك إلى قائمتك.</p>
+    </div>
+  </section>
+  <script src="media.js"></script>
+</body>
+</html>

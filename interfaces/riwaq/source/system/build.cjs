@@ -1,0 +1,12 @@
+'use strict';
+const fs=require('node:fs');
+const crypto=require('node:crypto');
+const path=require('node:path');
+const read=n=>fs.readFileSync(path.join(__dirname,n),'utf8').replace(/\r\n?/g,'\n');
+const css=read('system.css');
+const scripts=['lg/webOSTV.js','lg/webOSTV-dev.js','system.js'].map(read).join('\n;\n');
+new (require('node:vm').Script)(scripts);
+const hash=v=>"'sha256-"+crypto.createHash('sha256').update(v).digest('base64')+"'";
+const csp="default-src 'none'; script-src "+hash(scripts)+"; style-src "+hash(css)+"; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'";
+const html=read('page.html').replace('DEFAULT_CSP',csp).replace('<!-- SYSTEM_STYLE -->',()=>'<style>'+css+'</style>').replace('<!-- SYSTEM_SCRIPT -->',()=>'<script>'+scripts+'</script>');
+fs.writeFileSync(path.join(__dirname,'index.html'),html);

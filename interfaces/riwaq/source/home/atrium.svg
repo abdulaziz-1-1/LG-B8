@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" preserveAspectRatio="xMidYMid slice">
+ <defs>
+  <linearGradient id="s" x2=".26" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#122d36"/><stop offset=".49" stop-color="#416263"/><stop offset=".75" stop-color="#ad8872"/><stop offset="1" stop-color="#ce9973"/></linearGradient>
+  <linearGradient id="d" x2=".4" y2="1"><stop stop-color="#a98a68"/><stop offset=".55" stop-color="#695344"/><stop offset="1" stop-color="#3b3d38"/></linearGradient>
+  <linearGradient id="w" x2=".85" y2="1"><stop stop-color="#31534f"/><stop offset=".62" stop-color="#47625c"/><stop offset="1" stop-color="#192d2d"/></linearGradient>
+  <linearGradient id="cut" x1="0" y1=".5" x2="1" y2=".5"><stop stop-color="#293e3d"/><stop offset=".45" stop-color="#55726a"/><stop offset=".86" stop-color="#92a18a"/><stop offset="1" stop-color="#b3ae87"/></linearGradient>
+  <linearGradient id="lit" x2="1" y2=".45"><stop stop-color="#464c42"/><stop offset=".25" stop-color="#ab9871"/><stop offset=".52" stop-color="#dac18a"/><stop offset=".86" stop-color="#92896b"/><stop offset="1" stop-color="#4d5a50"/></linearGradient>
+  <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#64594b"/><stop offset=".3" stop-color="#3c4942"/><stop offset="1" stop-color="#1e3635"/></linearGradient>
+  <linearGradient id="beam" x2=".7" y2="1"><stop stop-color="#f1be7f" stop-opacity=".66"/><stop offset="1" stop-color="#d7ae7b" stop-opacity=".03"/></linearGradient>
+  <radialGradient id="aura"><stop stop-color="#f0bb86" stop-opacity=".62"/><stop offset="1" stop-color="#e2bb77" stop-opacity="0"/></radialGradient>
+ </defs>
+ <path fill="url(#s)" d="M0 0h1000v410H0z"/>
+ <ellipse fill="url(#aura)" cx="251" cy="170" rx="126" ry="99"/>
+ <circle cx="254" cy="176" r="25" fill="#f1d09c"/>
+ <path fill="#8a7265" d="M0 273q89-21 152-5c64 15 89 0 139-31 54-35 87-19 137-3 71 24 139 14 221-36 68-38 177-27 351 10v131H0z"/>
+ <path fill="#64746e" d="M0 296c103-12 183 22 260-2 87-30 119-63 177-53 68 13 105 16 159-10 84-38 150-22 224 2l180 4v102H0z"/>
+ <path fill="#435c57" d="M0 299c108 5 148 22 236 9 221-33 253-32 352-15 149 24 271-32 412-31v74H0z"/>
+ <path fill="url(#floor)" d="M0 310h1000v100H0z"/>
+ <g fill="none" stroke="#9a9781" opacity=".4"><path d="M0 328h1000M0 352h1000M0 390h1000M104 310 0 400M261 310l-31 100M389 310l78 100M574 310l196 100M809 310l191 61"/></g>
+ <!-- Recessed openings along the right-hand arcade -->
+ <path fill="url(#d)" fill-rule="evenodd" d="M589 61 1000 0v313l-411 2z M617 312h53V172q0-39-26-57-27 24-27 65z M705 312h68V159q0-43-32-66-36 28-36 79z M819 312h85V139q0-51-38-76-47 31-47 95z"/>
+ <path fill="#cbaa78" d="m589 61 411-61v6L589 70z" opacity=".74"/>
+ <path fill="#263c37" d="m600 71 400-60v10L600 86z" opacity=".37"/>
+ <path fill="url(#beam)" d="m615 311 56-1 79 100H596z M707 311l67-1 103 100h-169z M817 313l85-2 98 81v18H854z"/>
+ <!-- Main gate and its bevel -->
+ <path fill="url(#w)" fill-rule="evenodd" d="M0 0h566v338H0z M108 337h340V169c0-62-92-108-168-149-77 42-172 87-172 154z"/>
+ <path fill="url(#cut)" fill-rule="evenodd" d="M80 338V169C80 86 199 36 279-7c75 43 196 91 196 174v171h-27V169c0-62-92-108-168-149-77 42-172 87-172 154v164z"/>
+ <path fill="url(#lit)" fill-rule="evenodd" d="M100 339V173c0-69 100-118 180-161 81 44 176 92 176 157v170h-8V169c0-62-92-108-168-149-77 42-172 87-172 154v165z"/>
+ <path fill="#142c2a" d="M0 0h31v339H0zM510 0h7v339h-7z"/>
+ <path fill="#a59b78" opacity=".52" d="M34 0h2v336h-2zM520 0h2v339h-2z"/>
+ <path fill="#84907a" d="M0 332h111v6H0zM445 332h116v6H445z"/>
+ <path fill="#273c35" d="M0 338h117v8H0zM443 338h125v8H443z"/>
+ <path fill="#5c6858" d="M0 346h122l-8 5H0zM443 346h125l12 6H439z"/>
+ <path fill="url(#beam)" d="m111 342 333-2 112 70H0z"/>
+ <!-- Small stone seat -->
+ <path fill="#35473d" d="m368 306 75-3 14 4-79 6z"/><path fill="#a99975" d="m359 300 86-2 12 4-86 4z"/><path fill="#70694f" d="m371 306 86-4v5l-86 4z"/><path fill="#51574a" d="m375 311 6-1v12l-6 1zm70-4 5-1v11l-5 1z"/>
+</svg>
+

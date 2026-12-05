@@ -1,0 +1,16 @@
+{
+  "id": "local.riwaq.b8",
+  "version": "2.0.1",
+  "vendor": "Riwaq",
+  "type": "web",
+  "main": "index.html",
+  "title": "رِواق",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "iconColor": "#122622",
+  "resolution": "1920x1080",
+  "requiredACG": [
+    "application.launcher",
+    "systemconfig.query"
+  ]
+}

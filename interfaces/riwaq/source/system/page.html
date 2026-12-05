@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="DEFAULT_CSP">
+<title>التلفزيون · رواق</title>
+<!-- SYSTEM_STYLE -->
+</head>
+<body>
+<header><a class="back" id="back" href="../index.html?lang=ar" data-i="home">الرئيسية</a><span class="brand" data-i="brand">رواق</span></header>
+<main>
+<h1 data-i="title">التلفزيون</h1>
+<div class="columns">
+<section aria-labelledby="screen-title">
+<h2 id="screen-title" data-i="screen">معلومات الشاشة</h2>
+<dl id="facts"><div><dt data-i="viewport">مساحة عرض الواجهة</dt><dd id="size" dir="ltr"></dd></div></dl>
+<button id="read" type="button" data-i="read">قراءة بيانات التلفزيون</button>
+<p class="status" id="status" role="status" aria-live="polite"></p>
+</section>
+<section aria-labelledby="browser-title"><h2 id="browser-title" data-i="browser">متصفح الإنترنت</h2>
+<form id="address-form" novalidate>
+<label for="address" data-i="label">عنوان الموقع</label>
+<input id="address" type="url" dir="ltr" maxlength="2000" placeholder="https://" autocomplete="off" spellcheck="false">
+<button id="open" type="submit" data-i="open">فتح الموقع</button></form>
+<p id="browser-status" class="status" role="status" aria-live="polite"></p></section></div>
+<aside><h2 data-i="inputs">مداخل التلفزيون</h2><p data-i="inputsText">اضغط زر المصدر في ريموت LG لعرض مداخل الشاشة والأجهزة المتصلة.</p></aside>
+<section class="media-panel"><button id="media-toggle" type="button" aria-controls="media-panel" aria-expanded="false">توافق الوسائط</button>
+<div id="media-panel" hidden><p id="media-help" class="status"></p><dl id="media-results"></dl></div></section>
+</main>
+<!-- SYSTEM_SCRIPT -->
+</body></html>

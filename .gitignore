@@ -1,0 +1,5 @@
+dist/
+*.ipk
+node_modules/
+.webos/
+*.log

@@ -1,0 +1,142 @@
+{
+  "apps": [
+    {
+      "id": "amazon",
+      "title": "Prime Video"
+    },
+    {
+      "id": "cdp-30",
+      "title": "Plex"
+    },
+    {
+      "id": "com.apple.appletv",
+      "title": "Apple TV"
+    },
+    {
+      "id": "com.disney.disneyplus-prod",
+      "title": "Disney+"
+    },
+    {
+      "id": "com.intigral.webtv",
+      "title": "stc tv"
+    },
+    {
+      "id": "com.palmdts.devmode",
+      "title": "Developer Mode"
+    },
+    {
+      "id": "com.smarterstvplayers.net",
+      "title": "IPTVSmartersPlayer"
+    },
+    {
+      "id": "com.webos.app.accessibility",
+      "title": "إمكانية الوصول"
+    },
+    {
+      "id": "com.webos.app.browser",
+      "title": "متصفح الويب"
+    },
+    {
+      "id": "com.webos.app.btspeakerapp",
+      "title": "تشغيل الصوت عبر Bluetooth"
+    },
+    {
+      "id": "com.webos.app.connectionwizard",
+      "title": "موصل الجهاز"
+    },
+    {
+      "id": "com.webos.app.discovery",
+      "title": "LG Content Store"
+    },
+    {
+      "id": "com.webos.app.igallery",
+      "title": "المعرض"
+    },
+    {
+      "id": "com.webos.app.livemenu",
+      "title": "دليل التلفاز"
+    },
+    {
+      "id": "com.webos.app.livetv",
+      "title": "التلفاز المباشر"
+    },
+    {
+      "id": "com.webos.app.miracast",
+      "title": "Screen Share"
+    },
+    {
+      "id": "com.webos.app.multiview",
+      "title": "العرض المتعدد"
+    },
+    {
+      "id": "com.webos.app.music",
+      "title": "موسيقى"
+    },
+    {
+      "id": "com.webos.app.notificationcenter",
+      "title": "إشعارات "
+    },
+    {
+      "id": "com.webos.app.photovideo",
+      "title": "الصور والفيديو"
+    },
+    {
+      "id": "com.webos.app.recordings",
+      "title": "التسجيلات"
+    },
+    {
+      "id": "com.webos.app.scheduler",
+      "title": "المجدوِل"
+    },
+    {
+      "id": "com.webos.app.tvuserguide",
+      "title": "دليل المستخدم"
+    },
+    {
+      "id": "iboplayer.lg",
+      "title": "IBO Player"
+    },
+    {
+      "id": "net.mbc.shahid-lgapp",
+      "title": "شاهد  MBC"
+    },
+    {
+      "id": "netflix",
+      "title": "Netflix"
+    },
+    {
+      "id": "org.webosbrew.hbchannel",
+      "title": "Homebrew Channel"
+    },
+    {
+      "id": "watchit.com",
+      "title": "WATCH IT"
+    },
+    {
+      "id": "youtube.leanback.v4",
+      "title": "YouTube"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "com.webos.app.hdmi1",
+      "label": "HDMI 1",
+      "port": 1
+    },
+    {
+      "id": "com.webos.app.hdmi2",
+      "label": "HDMI 2",
+      "port": 2
+    },
+    {
+      "id": "com.webos.app.hdmi3",
+      "label": "HDMI 3",
+      "port": 3
+    },
+    {
+      "id": "com.webos.app.hdmi4",
+      "label": "HDMI 4",
+      "port": 4
+    }
+  ]
+}
