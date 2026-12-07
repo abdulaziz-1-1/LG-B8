@@ -1,6 +1,6 @@
 # LG B8 Home
 
-[العربية](README.ar.md) · [Downloads](https://github.com/abdulaziz-1-1/LG-B8/releases/latest)
+[العربية](README.ar.md) · [Downloads](https://github.com/abdulaziz-1-1/LG-B8/releases/tag/b8-interfaces-2026-12)
 
 Two home-screen projects for LG OLED B8 TVs running webOS 4.x.
 

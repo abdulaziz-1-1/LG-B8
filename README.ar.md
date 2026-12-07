@@ -4,7 +4,7 @@
 
 واجهتان لتلفزيون LG OLED B8 بنظام webOS 4.x. اختَر الواجهة اللي تناسب استخدامك، وكل واحدة لها حزمة تثبيت مستقلة.
 
-[English](README.md) · [التنزيل](https://github.com/abdulaziz-1-1/LG-B8/releases/latest) · [ملاحظات الواجهات](interfaces/README.md)
+[English](README.md) · [التنزيل](https://github.com/abdulaziz-1-1/LG-B8/releases/tag/b8-interfaces-2026-12) · [ملاحظات الواجهات](interfaces/README.md)
 
 | الواجهة | الإصدار | المزايا |
 | --- | --- | --- |
